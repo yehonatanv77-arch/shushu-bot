@@ -10296,7 +10296,7 @@
   ],
   "community": {
     "fun_poll": "2026-11-12",
-    "welcome": "2026-12-02",
+    "welcome": "2026-12-03",
     "invite": "2026-12-02",
     "poll_close": "2026-11-27",
     "trend": "2026-11-08",
@@ -10306,7 +10306,7 @@
     "event_list_tg": "2026-11-11",
     "warmup": "2026-11-17"
   },
-  "wa_group_size": 179,
+  "wa_group_size": 180,
   "last_slot": "2026-12-03#7",
   "brand_poll": {
     "message_id": 3464,
