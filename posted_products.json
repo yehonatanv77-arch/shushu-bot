@@ -1225,7 +1225,7 @@
       "telegram_message_ids": []
     }
   },
-  "run_count": 510,
+  "run_count": 511,
   "category_pref": {
     "wa_id": "3EB049D21CE0904837867E",
     "votes": {
@@ -10577,7 +10577,7 @@
     "warmup": "2026-11-17"
   },
   "wa_group_size": 179,
-  "last_slot": "2026-12-04#7",
+  "last_slot": "2026-12-04#8",
   "brand_poll": {},
   "favorite_brand": {
     "brand": "Nike",
