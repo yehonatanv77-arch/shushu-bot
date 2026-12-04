@@ -1225,7 +1225,7 @@
       "telegram_message_ids": []
     }
   },
-  "run_count": 505,
+  "run_count": 506,
   "category_pref": {
     "wa_id": "3EB049D21CE0904837867E",
     "votes": {
@@ -10434,7 +10434,7 @@
     "fun_poll": "2026-11-12",
     "welcome": "2026-12-03",
     "invite": "2026-12-03",
-    "poll_close": "2026-11-27",
+    "poll_close": "2026-12-04",
     "trend": "2026-11-08",
     "poll": "2026-12-01",
     "event": "2026-11-10",
@@ -10443,26 +10443,16 @@
     "warmup": "2026-11-17"
   },
   "wa_group_size": 180,
-  "last_slot": "2026-12-04#2",
-  "brand_poll": {
-    "message_id": 3464,
-    "options": [
-      "Miu Miu",
-      "Alo",
-      "Nike",
-      "Gucci"
-    ],
-    "wa_id": "3EB070EA14D51D00FD21E2",
-    "date": "2026-12-01"
-  },
+  "last_slot": "2026-12-04#3",
+  "brand_poll": {},
   "favorite_brand": {
-    "brand": "Adidas",
-    "until": "2026-12-04",
+    "brand": "Nike",
+    "until": "2026-12-11",
     "votes": {
-      "Adidas": 2,
-      "Saint Laurent": 0,
-      "Celine": 0,
-      "Miu Miu": 0
+      "Miu Miu": 0,
+      "Alo": 0,
+      "Nike": 2,
+      "Gucci": 0
     }
   },
   "event_list": {
