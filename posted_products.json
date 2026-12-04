@@ -1225,7 +1225,7 @@
       "telegram_message_ids": []
     }
   },
-  "run_count": 511,
+  "run_count": 512,
   "category_pref": {
     "wa_id": "3EB049D21CE0904837867E",
     "votes": {
@@ -10567,7 +10567,7 @@
   "community": {
     "fun_poll": "2026-11-12",
     "welcome": "2026-12-04",
-    "invite": "2026-12-03",
+    "invite": "2026-12-04",
     "poll_close": "2026-12-04",
     "trend": "2026-11-08",
     "poll": "2026-12-01",
@@ -10577,7 +10577,7 @@
     "warmup": "2026-11-17"
   },
   "wa_group_size": 179,
-  "last_slot": "2026-12-04#8",
+  "last_slot": "2026-12-04#9",
   "brand_poll": {},
   "favorite_brand": {
     "brand": "Nike",
