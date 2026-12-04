@@ -10466,63 +10466,63 @@
     }
   },
   "event_list": {
-    "date": "2026-11-27",
+    "date": "2026-12-04",
     "items": [
       {
-        "id": "68f53c4b-765a-4a4f-aca3-1bed4c1e1340",
-        "name": "מכנסי ג'ינס דגם Levi's רחבים עם קרעים",
-        "name_en": "Levi's Wide Leg Ripped Jeans",
-        "price": 112.0,
-        "category_id": "5a8b79fa-f6a0-47c1-99c5-09095a950839"
+        "id": "afbab9c3-989a-42e8-ad24-dc77750cf5f9",
+        "name": "קפוצ'ון פולו בר של ראלף לורן",
+        "name_en": "Polo Ralph Lauren Polo Bear Hoodie",
+        "price": 135.0,
+        "category_id": "9eef6606-7d35-4700-9433-8cb6e5410d35"
       },
       {
-        "id": "2d99d91c-5de2-4927-8c35-283617c6613b",
-        "name": "מכנסי טרנינג Scuba של לולולמון",
-        "name_en": "Lululemon Scuba Oversized Joggers",
-        "price": 118.0,
-        "category_id": "18cf0cec-b4e2-49c5-98d7-d78155ebaf2f"
-      },
-      {
-        "id": "f13db50c-721c-4594-905a-68e0b51ea835",
-        "name": "מכנסי כדורסל ג'ורדן דיימונד",
-        "name_en": "Jordan Diamond Basketball Shorts",
-        "price": 109.0,
-        "category_id": "18cf0cec-b4e2-49c5-98d7-d78155ebaf2f"
-      },
-      {
-        "id": "e67b3cec-ca79-4bd9-8a0c-9c0e49fa6696",
-        "name": "ג'קט שרפה פליז UGG Marlene",
-        "name_en": "UGG Marlene Sherpa Jacket",
-        "price": 138.0,
+        "id": "d98d9137-c0a4-4c8d-bbb8-781babc6be54",
+        "name": "מעיל פוך פראדה לנשים",
+        "name_en": "Prada Women's Puffer Jacket",
+        "price": 115.0,
         "category_id": "81a4faf3-96f3-456e-be10-4d9060ad55b3"
       },
       {
-        "id": "39f17943-5f91-4e27-b7c7-81cf54261ea0",
-        "name": "משקפי שמש גוצ'י עגולים",
-        "name_en": "Gucci Round Sunglasses",
-        "price": 125.0,
-        "category_id": "105c4ef2-81b7-4ddf-9cc1-d7d64dc46d29"
+        "id": "9765a277-a29c-49a8-a008-bc72c8a1928e",
+        "name": "קפוצ'ון The North Face גרפי Expedition Proven",
+        "name_en": "The North Face Expedition Proven Graphic Hoodie",
+        "price": 140.0,
+        "category_id": "9eef6606-7d35-4700-9433-8cb6e5410d35"
       },
       {
-        "id": "6a1c8aaa-35cd-41cf-a52c-26dc70e7cb1a",
-        "name": "אדידס סמבה דפס מנומר",
-        "name_en": "Adidas Samba Leopard Print",
+        "id": "463f6925-0624-4786-b295-90255cf54581",
+        "name": "ג'קט צמר של UGG",
+        "name_en": "UGG  Wool Jacket",
+        "price": 125.0,
+        "category_id": "81a4faf3-96f3-456e-be10-4d9060ad55b3"
+      },
+      {
+        "id": "3da7da52-23e8-4f51-9c31-a1e67675db77",
+        "name": "נעלי אדידס סמבה רוז (Sambarose) לבן ושחור",
+        "name_en": "Adidas Sambarose White Black",
         "price": 149.0,
         "category_id": "9a4e7159-11ad-4a88-a784-5029eed17b84"
       },
       {
-        "id": "2b1b99df-1fc9-42f4-8bff-427413776ac5",
-        "name": "ארנק עור טומי הילפיגר לגבר",
-        "name_en": "Tommy Hilfiger Men's Leather Wallet",
-        "price": 103.0,
+        "id": "a732a024-d6c3-4a9f-9cda-daf2a3aea468",
+        "name": "ארנק לואי ויטון Rosalie Coin Purse",
+        "name_en": "Louis Vuitton Rosalie Coin Purse",
+        "price": 109.0,
         "category_id": "a4c770f5-ce1d-404e-9cff-d80699d0266e"
       },
       {
-        "id": "9a3428e1-f8b5-4b2f-b219-8d26043866bf",
-        "name": "מגפי זמש עם פלטפורמה אג",
-        "name_en": "Platform Suede Boots UGG",
-        "price": 142.0,
+        "id": "e6e12397-1414-4c8a-afb6-ec6288e8a224",
+        "name": "מגפוני זמש חומים עם עקב רחב זארה",
+        "name_en": "Brown Suede Pointed-Toe Ankle Boots ZARA",
+        "price": 130.0,
         "category_id": "40d47943-7c16-49b8-8852-8b5fea6ffd7d"
+      },
+      {
+        "id": "ecdc9b30-700e-42bb-924b-e22c42aad066",
+        "name": "תיק נשיאה של אדידס",
+        "name_en": "Adidas Tote Bag",
+        "price": 102.0,
+        "category_id": "8f3d2402-3222-4dd1-853a-0455f55d20e7"
       }
     ]
   },
@@ -10531,8 +10531,8 @@
     "wa_id": "3EB01D75E28104B4E3246F",
     "winner": "מעילים ובגדי חורף",
     "votes": {
-      "נעליים וסניקרס": 1,
-      "מעילים ובגדי חורף": 3
+      "מעילים ובגדי חורף": 4,
+      "נעליים וסניקרס": 1
     }
   }
 }
