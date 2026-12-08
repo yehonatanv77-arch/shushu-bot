@@ -11688,7 +11688,7 @@
     "invite": "2026-12-07",
     "poll_close": "2026-12-04",
     "trend": "2026-11-08",
-    "poll": "2026-12-01",
+    "poll": "2026-12-08",
     "event": "2026-11-10",
     "event_list_wa": "2026-11-11",
     "event_list_tg": "2026-11-11",
@@ -11696,7 +11696,17 @@
   },
   "wa_group_size": 179,
   "last_slot": "2026-12-08#4",
-  "brand_poll": {},
+  "brand_poll": {
+    "message_id": 3466,
+    "options": [
+      "Alo",
+      "Gucci",
+      "Saint Laurent",
+      "Ralph Lauren"
+    ],
+    "wa_id": "3EB0AC7108DBCADB70DBB0",
+    "date": "2026-12-08"
+  },
   "favorite_brand": {
     "brand": "Nike",
     "until": "2026-12-11",
