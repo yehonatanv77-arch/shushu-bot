@@ -1225,7 +1225,7 @@
       "telegram_message_ids": []
     }
   },
-  "run_count": 580,
+  "run_count": 581,
   "category_pref": {
     "wa_id": "3EB049D21CE0904837867E",
     "votes": {
@@ -12401,7 +12401,7 @@
     "warmup": "2026-11-17"
   },
   "wa_group_size": 177,
-  "last_slot": "2026-12-10#6",
+  "last_slot": "2026-12-10#7",
   "brand_poll": {
     "message_id": 3466,
     "options": [
