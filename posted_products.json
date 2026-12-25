@@ -1225,7 +1225,7 @@
       "telegram_message_ids": []
     }
   },
-  "run_count": 754,
+  "run_count": 755,
   "category_pref": {
     "wa_id": "3EB049D21CE0904837867E",
     "votes": {
@@ -16312,7 +16312,7 @@
     "fun_poll": "2026-11-12",
     "welcome": "2026-12-10",
     "invite": "2026-12-24",
-    "poll_close": "2026-12-18",
+    "poll_close": "2026-12-25",
     "trend": "2026-11-08",
     "poll": "2026-12-08",
     "event": "2026-11-10",
@@ -16321,7 +16321,7 @@
     "warmup": "2026-11-17"
   },
   "wa_group_size": 177,
-  "last_slot": "2026-12-25#2",
+  "last_slot": "2026-12-25#3",
   "brand_poll": {},
   "favorite_brand": {
     "brand": "Ralph Lauren",
