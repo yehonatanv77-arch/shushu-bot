@@ -1225,7 +1225,7 @@
       "telegram_message_ids": []
     }
   },
-  "run_count": 847,
+  "run_count": 848,
   "category_pref": {
     "wa_id": "3EB049D21CE0904837867E",
     "votes": {
@@ -18423,7 +18423,7 @@
     "warmup": "2026-11-17"
   },
   "wa_group_size": 177,
-  "last_slot": "2027-01-02#2",
+  "last_slot": "2027-01-02#3",
   "brand_poll": {},
   "favorite_brand": {
     "brand": "Ralph Lauren",
